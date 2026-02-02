@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Carousel – Clear Images</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* Carousel height control */
+    .carousel-item {
+      height: 150vh;
+      min-height: 300px;
+    }
+
+    /* Clear & sharp images */
+    .carousel-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: contrast(1.05) saturate(1.1);
+    }
+
+    /* Smooth animation */
+    .carousel-item {
+      transition: transform 1s ease-in-out, opacity 1s ease-in-out;
+    }
+
+    /* Dark overlay (premium look) */
+    .carousel-item::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.25);
+    }
+
+    /* Mobile optimization */
+    @media (max-width: 768px) {
+      .carousel-item {
+        height: 50vh;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div id="carouselExampleIndicators" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://static.arynews.tv/zip-archives/wp-content/uploads/2025/02/Smriti-Mandhana.jpg?imageMogr2/format/jpg" alt="Slide 1">
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://i.ytimg.com/vi/TxXwlMfmNQc/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDYSgYFQTnioOTWoYrRL41JXIoCFQ"alt="Slide 2">
+      <p>Smriti Mandhana</p>
+
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://sosimg.sgp1.cdn.digitaloceanspaces.com/artist-gallery/4717213_1711431019.webp" alt="Slide 3">
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
